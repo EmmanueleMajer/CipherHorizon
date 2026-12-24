@@ -86,7 +86,7 @@ Estas referências não demonstram conformidade do jogo com padrões, execução
 
 ### Pesquisa e preservação
 
-A trilha de pesquisa está organizada em [research/README.md](research/README.md). [Publicação indicada pelo mantenedor no Issuu](https://issuu.com/emmanuelemajer/docs/emmanuele_majer-artigo_cient_fico). A identidade bibliográfica e os bytes do documento ainda não foram verificados; título, autores, DOI, versão e SHA-256 permanecem pendentes de validação. Um hash calculado agora não prova existência em data histórica nem autoria.
+A trilha de pesquisa está organizada em [research/README.md](research/README.md). [Publicação indicada pelo mantenedor no Issuu](https://issuu.com/emmanuelemajer/docs/emmanuele_majer-artigo_cient_fico). O PDF recebido para análise declara o título **Arquitetura Unificada de Fluxo Geométrico para Computação de Curvas Elípticas em GPU utilizando CUDA**, autoria de Emmanuele F. Doglioni Majer e data de 04.07.2026 (data declarada no documento, não de publicação independentemente confirmada). A proposta descreve arquitetura modular de computação matemática em GPU; os resultados e limites reportados no próprio texto não constituem validação independente nem benchmark do minigame. DOI, versão oficial, SHA-256 do original e evidência temporal permanecem pendentes. Um hash calculado agora não prova existência em data histórica nem autoria.
 
 Não atribuir licença a material ou documentos de terceiros. Consultar o mantenedor antes de redistribuir o conteúdo; a visibilidade pública do código não presume autorização geral para qualquer uso.
 
