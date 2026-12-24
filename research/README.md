@@ -13,14 +13,19 @@ Este diretório registra informações bibliográficas e evidências verificáve
 | Instituição/repositório/editora | Pendente de fonte |
 | DOI/identificador persistente | Pendente de fonte |
 | URL indicada pelo mantenedor | [Publicação no Issuu](https://issuu.com/emmanuelemajer/docs/emmanuele_majer-artigo_cient_fico); metadados não verificados |
-| Data declarada no rodapé / extensão | 04.07.2026 (não confirmação independente de publicação); 5 páginas no PDF recebido |\n| Versão oficial | Pendente de verificação |
+| Data declarada no rodapé / extensão | 04.07.2026 (não confirmação independente de publicação); 5 páginas no PDF recebido |
+| Versão oficial | Pendente de verificação |
 | Licença ou autorização de publicação | Pendente de confirmação |
 | Nome e tamanho exatos do original para preservação | Pendente de recebimento e verificação |
 | SHA-256 do arquivo | Não calculado; original não fornecido |
 | Data/hora UTC do cálculo | Não registrada |
 | Evidência temporal independente | Não apresentada |
 
-## Síntese do texto recebido\n\nO documento apresenta uma proposta de arquitetura modular para computação de operações matemáticas de curva elíptica em GPU CUDA. A conclusão do autor informa viabilidade experimental, modularidade e reutilização; benchmarking quantitativo comparativo, throughput e extensões são apontados como trabalhos futuros. Isso não comprova desempenho do minigame, quebra criptográfica, validação por pares, autoria exclusiva ou certificação.\n\n## Procedimento proposto
+## Síntese do texto recebido
+
+O documento apresenta uma proposta de arquitetura modular para computação de operações matemáticas de curva elíptica em GPU CUDA. A conclusão do autor informa viabilidade experimental, modularidade e reutilização; benchmarking quantitativo comparativo, throughput e extensões são apontados como trabalhos futuros. Isso não comprova desempenho do minigame, quebra criptográfica, validação por pares, autoria exclusiva ou certificação.
+
+## Procedimento proposto
 
 1. Receber do mantenedor o documento original ou sua URL pública oficial; confirmar identidade, edição, origem e permissões.
 2. Preservar os bytes exatos do arquivo em cópia íntegra e autorizada. Calcular SHA-256 **sobre o arquivo original**, registrando o tamanho, algoritmo, data/hora UTC e responsável. Não substituir nem normalizar o PDF.
